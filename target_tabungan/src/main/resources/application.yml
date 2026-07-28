@@ -1,0 +1,16 @@
+server:
+  port: 75
+
+spring:
+  application:
+    name: target-tabungan-service
+  mongodb:
+    uri: mongodb+srv://dwisetyawan:dwisetyawan11mdb@clusterws.llsxo4w.mongodb.net/
+    database: db_sikp_apigateway
+
+eureka:
+  client:
+    service-url:
+      defaultZone: http://localhost:72/eureka
+  instance:
+    prefer-ip-address: true

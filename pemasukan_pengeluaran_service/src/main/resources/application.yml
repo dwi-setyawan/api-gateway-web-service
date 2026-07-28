@@ -1,0 +1,25 @@
+server:
+  port: 74
+
+spring:
+  application:
+    name: pemasukan-pengeluaran-service
+  datasource:
+    url: jdbc:mysql://localhost:3306/db_sikp_apigateway?createDatabaseIfNotExist=true
+    username: root
+    password: ""
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.MySQLDialect
+
+eureka:
+  client:
+    service-url:
+      defaultZone: http://localhost:72/eureka
+  instance:
+    prefer-ip-address: true
